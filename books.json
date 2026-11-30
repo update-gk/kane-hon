@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:50:53+09:00",
+ "updated": "2026-11-30T11:25:00+09:00",
  "genre": "ビジネス・経済・就職",
  "books": [
   {
@@ -14,48 +14,6 @@
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2036/9784775992036_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18893260/",
    "rank": 5,
-   "mv": -3
-  },
-  {
-   "id": "9784434275852",
-   "isbn": "9784434275852",
-   "t": "9つの悪魔に支配された韓国経済の悲劇",
-   "a": "真壁昭夫",
-   "p": "株式会社白秋社",
-   "y": 1650,
-   "c": "eco",
-   "date": "2020-07-21",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5852/9784434275852.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/16317075/",
-   "rank": 18,
-   "mv": 0
-  },
-  {
-   "id": "9784262174839",
-   "isbn": "9784262174839",
-   "t": "積極的な投資ができるデイトレチャート大全",
-   "a": "戸松 信博",
-   "p": "池田書店",
-   "y": 2090,
-   "c": "inv",
-   "date": "2023-03-27",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4839/9784262174839_1_2.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/17398613/",
-   "rank": 19,
-   "mv": 0
-  },
-  {
-   "id": "9784046060228",
-   "isbn": "9784046060228",
-   "t": "ギガ速FX　月の手取り439万円を獲得したゾーントレードの極意【完全無修正】",
-   "a": "リオン",
-   "p": "KADOKAWA",
-   "y": 1980,
-   "c": "inv",
-   "date": "2023-03-31",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0228/9784046060228_1_5.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/17413328/",
-   "rank": 20,
    "mv": 0
   },
   {
@@ -69,8 +27,8 @@
    "date": "2023-04-20",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3695/9784883843695_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/17468358/",
-   "rank": 10,
-   "mv": 4
+   "rank": 14,
+   "mv": -4
   },
   {
    "id": "9784478116982",
@@ -83,8 +41,8 @@
    "date": "2023-06-29",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6982/9784478116982_1_10.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/17490187/",
-   "rank": 11,
-   "mv": -3
+   "rank": 15,
+   "mv": -4
   },
   {
    "id": "9784023341449",
@@ -97,8 +55,8 @@
    "date": "2023-11-07",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1449/9784023341449_1_4.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/17662800/",
-   "rank": 6,
-   "mv": 3
+   "rank": 11,
+   "mv": -5
   },
   {
    "id": "9784023323780",
@@ -111,21 +69,21 @@
    "date": "2024-11-20",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3780/9784023323780_1_5.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18041936/",
-   "rank": 3,
-   "mv": -2
+   "rank": 2,
+   "mv": 1
   },
   {
-   "id": "9784766835373",
-   "isbn": "9784766835373",
-   "t": "金融機関行職員の　サイバーセキュリティの基本（銀行業務検定試験　金融サイバーセキュリティ3級　公式テキスト＆問題集）",
-   "a": "株式会社エス・ピー・ネットワーク総合研究部",
-   "p": "経済法令研究会",
-   "y": 2530,
+   "id": "9784866519197",
+   "isbn": "9784866519197",
+   "t": "相続・贈与のお金と手続き　弁護士・税理士が教える最善の進め方Q＆A大全",
+   "a": "根本達矢/佐藤省吾/山本宏/山本文枝/佐藤正明",
+   "p": "文響社",
+   "y": 1848,
    "c": "eco",
-   "date": "2025-11-26",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5373/9784766835373_1_13.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18410095/",
-   "rank": 7,
+   "date": "2025-04-03",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9197/9784866519197_1_4.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18150152/",
+   "rank": 10,
    "mv": "new"
   },
   {
@@ -139,21 +97,35 @@
    "date": "2026-04-03",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9749/9784046079749_1_24.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18531410/",
-   "rank": 1,
-   "mv": 2
+   "rank": 3,
+   "mv": -2
   },
   {
-   "id": "9784478122990",
-   "isbn": "9784478122990",
-   "t": "「株ノート」で60歳から1億円",
-   "a": "小林良次",
-   "p": "ダイヤモンド社",
+   "id": "9784766874303",
+   "isbn": "9784766874303",
+   "t": "金融AMLオフィサー［基本］［実践］対策問題集　2026年度受験用",
+   "a": "",
+   "p": "経済法令研究会",
+   "y": 2200,
+   "c": "eco",
+   "date": "2026-05-14",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4303/9784766874303_1_4.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18543269/",
+   "rank": 16,
+   "mv": "new"
+  },
+  {
+   "id": "9784833440929",
+   "isbn": "9784833440929",
+   "t": "プアジャパン",
+   "a": "橘玲",
+   "p": "プレジデント社",
    "y": 1870,
-   "c": "inv",
-   "date": "2026-08-27",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2990/9784478122990_1_2.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18661863/",
-   "rank": 12,
+   "c": "eco",
+   "date": "2026-06-16",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0929/9784833440929_1_4.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18641149/",
+   "rank": 1,
    "mv": "new"
   },
   {
@@ -167,8 +139,8 @@
    "date": "2026-08-31",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4809/9784776214809_1_10.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18750505/",
-   "rank": 2,
-   "mv": 2
+   "rank": 4,
+   "mv": -2
   },
   {
    "id": "9784043302260",
@@ -181,22 +153,8 @@
    "date": "2026-09-11",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2260/9784043302260_1_25.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18716880/",
-   "rank": 13,
-   "mv": "new"
-  },
-  {
-   "id": "9784121029263",
-   "isbn": "9784121029263",
-   "t": "思い込みの経済学",
-   "a": "大竹文雄",
-   "p": "中央公論新社",
-   "y": 1254,
-   "c": "eco",
-   "date": "2026-09-18",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9263/9784121029263_1_4.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18738460/",
-   "rank": 14,
-   "mv": 3
+   "rank": 12,
+   "mv": 1
   },
   {
    "id": "9784866809557",
@@ -209,7 +167,35 @@
    "date": "2026-09-18",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9557/9784866809557_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18747107/",
-   "rank": 15,
+   "rank": 17,
+   "mv": -2
+  },
+  {
+   "id": "9784299081070",
+   "isbn": "9784299081070",
+   "t": "ひろゆきのお金の教科書",
+   "a": "ひろゆき(西村博之)",
+   "p": "宝島社",
+   "y": 1650,
+   "c": "eco",
+   "date": "2026-10-15",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1070/9784299081070_1_2.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18780346/",
+   "rank": 19,
+   "mv": "new"
+  },
+  {
+   "id": "9784911636176",
+   "isbn": "9784911636176",
+   "t": "高市政権の本格始動で、日本株の大相場はこれからだ",
+   "a": "武者陵司",
+   "p": "かや書房",
+   "y": 1980,
+   "c": "inv",
+   "date": "2026-10-28",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6176/9784911636176_1_6.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18779565/",
+   "rank": 18,
    "mv": "new"
   },
   {
@@ -247,8 +233,8 @@
    "date": "2026-11-17",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5511/9784003415511_1_9.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18854163/",
-   "rank": 9,
-   "mv": 3
+   "rank": 13,
+   "mv": -4
   },
   {
    "id": "9784801827837",
@@ -357,8 +343,8 @@
    "date": "2026-11-19",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2693/9784478122693_1_3.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18816539/",
-   "rank": 4,
-   "mv": "new"
+   "rank": 6,
+   "mv": -2
   },
   {
    "id": "9784054071360",
@@ -397,20 +383,6 @@
    "url": "https://books.rakuten.co.jp/rb/18857181/"
   },
   {
-   "id": "9784296128099",
-   "isbn": "9784296128099",
-   "t": "株式投資2027",
-   "a": "前田昌孝",
-   "p": "日経BP 日本経済新聞出版",
-   "y": 1320,
-   "c": "inv",
-   "date": "2026-11-20",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8099/9784296128099_1_6.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18825660/",
-   "rank": 16,
-   "mv": "new"
-  },
-  {
    "id": "9784828428741",
    "isbn": "9784828428741",
    "t": "稼ぐ中小企業と役立つ銀行",
@@ -445,6 +417,18 @@
    "date": "2026-11-20",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5517/9784296125517_1_3.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18825845/"
+  },
+  {
+   "id": "9784296128099",
+   "isbn": "9784296128099",
+   "t": "株式投資2027",
+   "a": "前田昌孝",
+   "p": "日経BP 日本経済新聞出版",
+   "y": 1320,
+   "c": "inv",
+   "date": "2026-11-20",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8099/9784296128099_1_6.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18825660/"
   },
   {
    "id": "9784801207981",
@@ -543,6 +527,34 @@
    "url": "https://books.rakuten.co.jp/rb/18903363/"
   },
   {
+   "id": "9784776214816",
+   "isbn": "9784776214816",
+   "t": "月給28万円の会社員が2億貯めた株式投資",
+   "a": "桶井道",
+   "p": "アスコム",
+   "y": 1980,
+   "c": "inv",
+   "date": "2026-11-26",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4816/9784776214816_1_4.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18883254/",
+   "rank": 7,
+   "mv": "new"
+  },
+  {
+   "id": "9784478124734",
+   "isbn": "9784478124734",
+   "t": "すごい分散投資",
+   "a": "中島　武信",
+   "p": "ダイヤモンド社",
+   "y": 1870,
+   "c": "inv",
+   "date": "2026-11-26",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4734/9784478124734_1_2.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18816545/",
+   "rank": 8,
+   "mv": "new"
+  },
+  {
    "id": "9784866368160",
    "isbn": "9784866368160",
    "t": "初心者なら株のデイトレでお金をふやしなさい（改訂）",
@@ -613,18 +625,6 @@
    "date": "2026-11-26",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4246/9784300124246_1_52.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18804371/"
-  },
-  {
-   "id": "9784478124734",
-   "isbn": "9784478124734",
-   "t": "すごい分散投資",
-   "a": "中島　武信",
-   "p": "ダイヤモンド社",
-   "y": 1870,
-   "c": "inv",
-   "date": "2026-11-26",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4734/9784478124734_1_2.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18816545/"
   },
   {
    "id": "9784801827912",
@@ -771,18 +771,16 @@
    "url": "https://books.rakuten.co.jp/rb/18846765/"
   },
   {
-   "id": "9784591190562",
-   "isbn": "9784591190562",
-   "t": "お金は攻略できる1　マネー　お金の基本ルール編",
-   "a": "橘　玲",
-   "p": "ポプラ社",
-   "y": 1760,
+   "id": "9784322147278",
+   "isbn": "9784322147278",
+   "t": "金融機関のリスクベース・サイバーセキュリティ",
+   "a": "遠藤　正之",
+   "p": "金融財政事情研究会",
+   "y": 2750,
    "c": "eco",
-   "date": "2026-12-01",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0562/9784591190562.gif?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18875808/",
-   "rank": 17,
-   "mv": "new"
+   "date": "2026-11-30",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7278/9784322147278_1_3.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18882300/"
   },
   {
    "id": "9784788928923",
@@ -794,7 +792,9 @@
    "c": "eco",
    "date": "2026-12-01",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8923/9784788928923_1_7.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18800814/"
+   "url": "https://books.rakuten.co.jp/rb/18800814/",
+   "rank": 20,
+   "mv": "new"
   },
   {
    "id": "9784300123782",
@@ -809,6 +809,18 @@
    "url": "https://books.rakuten.co.jp/rb/18804521/"
   },
   {
+   "id": "9784591190562",
+   "isbn": "9784591190562",
+   "t": "お金は攻略できる1　マネー　お金の基本ルール編",
+   "a": "橘　玲",
+   "p": "ポプラ社",
+   "y": 1760,
+   "c": "eco",
+   "date": "2026-12-01",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0562/9784591190562.gif?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18875808/"
+  },
+  {
    "id": "9784591192160",
    "isbn": "9784591192160",
    "t": "お金は攻略できる2　ファイナンス　お金が動くしくみ編",
@@ -821,18 +833,6 @@
    "url": "https://books.rakuten.co.jp/rb/18875726/"
   },
   {
-   "id": "9784322147056",
-   "isbn": "9784322147056",
-   "t": "金融市場の「波」の乗り方",
-   "a": "浪岡　宏",
-   "p": "金融財政事情研究会",
-   "y": 3190,
-   "c": "eco",
-   "date": "2026-12-01",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7056/9784322147056_1_2.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18893017/"
-  },
-  {
    "id": "9784641490369",
    "isbn": "9784641490369",
    "t": "トランプ関税と財政・国際貿易・産業の行方　財政研究第22巻",
@@ -841,7 +841,7 @@
    "y": 5500,
    "c": "eco",
    "date": "2026-12-02",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0369/9784641490369_1_31.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0369/9784641490369_1_33.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18816208/"
   },
   {
@@ -903,8 +903,8 @@
    "date": "2026-12-03",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2095/9784569862095_1_4.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18850342/",
-   "rank": 8,
-   "mv": "new"
+   "rank": 9,
+   "mv": -1
   },
   {
    "id": "9784478125991",
@@ -1035,7 +1035,7 @@
    "y": 1870,
    "c": "eco",
    "date": "2026-12-04",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1704/9784909151704_1_30.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1704/9784909151704_1_32.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18903360/"
   },
   {
@@ -1095,7 +1095,7 @@
    "y": 2420,
    "c": "biz",
    "date": "2026-12-09",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9955/9784798199955_1_103.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9955/9784798199955_1_105.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18850565/"
   },
   {
@@ -1239,7 +1239,7 @@
    "y": 2970,
    "c": "eco",
    "date": "2026-12-14",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6752/9784641166752_1_76.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6752/9784641166752_1_78.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18867921/"
   },
   {
@@ -1555,18 +1555,6 @@
    "url": "https://books.rakuten.co.jp/rb/18893497/"
   },
   {
-   "id": "9784766431582",
-   "isbn": "9784766431582",
-   "t": "検証・非伝統的金融政策",
-   "a": "白塚重典",
-   "p": "慶應義塾大学出版会",
-   "y": 5940,
-   "c": "eco",
-   "date": "2026-12-21",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1582/9784766431582.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18918466/"
-  },
-  {
    "id": "9784535541481",
    "isbn": "9784535541481",
    "t": "プラットフォームの経済学",
@@ -1635,7 +1623,7 @@
    "y": 2970,
    "c": "eco",
    "date": "2026-12-23",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6776/9784641166776_1_5.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6776/9784641166776_1_7.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18868063/"
   },
   {
@@ -1707,7 +1695,7 @@
    "y": 2420,
    "c": "eco",
    "date": "2026-12-24",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1567/9784641151567_1_73.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1567/9784641151567_1_75.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18816232/"
   },
   {
@@ -1755,7 +1743,7 @@
    "y": 5280,
    "c": "eco",
    "date": "2026-12-25",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6745/9784641166745_1_31.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6745/9784641166745_1_33.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18868062/"
   },
   {
