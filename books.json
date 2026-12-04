@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-04T05:51:49+09:00",
+ "updated": "2026-12-04T19:30:56+09:00",
  "genre": "ビジネス・経済・就職",
  "books": [
-  {
-   "id": "9784198624767",
-   "isbn": "9784198624767",
-   "t": "史上最強の投資家バフェットの教訓",
-   "a": "メアリー・バフェット/デビッド・クラーク",
-   "p": "徳間書店",
-   "y": 1870,
-   "c": "inv",
-   "date": null,
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4767/9784198624767.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/5369343/",
-   "rank": 8,
-   "mv": "new"
-  },
   {
    "id": "9784775972786",
    "isbn": "9784775972786",
@@ -27,8 +13,8 @@
    "date": null,
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2786/9784775972786.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/16618325/",
-   "rank": 10,
-   "mv": "new"
+   "rank": 9,
+   "mv": 1
   },
   {
    "id": "9784775973479",
@@ -41,8 +27,8 @@
    "date": null,
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3479/9784775973479_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18563932/",
-   "rank": 14,
-   "mv": 2
+   "rank": 13,
+   "mv": 1
   },
   {
    "id": "9784478029077",
@@ -55,8 +41,8 @@
    "date": "2015-06-25",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9077/9784478029077_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/13092096/",
-   "rank": 15,
-   "mv": "new"
+   "rank": 14,
+   "mv": 1
   },
   {
    "id": "9784801400603",
@@ -69,8 +55,8 @@
    "date": "2018-11-08",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0603/9784801400603_1_7.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/15631025/",
-   "rank": 16,
-   "mv": 4
+   "rank": 15,
+   "mv": 1
   },
   {
    "id": "9784434275852",
@@ -83,8 +69,8 @@
    "date": "2020-07-21",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5852/9784434275852.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/16317075/",
-   "rank": 17,
-   "mv": "new"
+   "rank": 16,
+   "mv": 1
   },
   {
    "id": "9784046060228",
@@ -97,8 +83,8 @@
    "date": "2023-03-31",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0228/9784046060228_1_5.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/17413328/",
-   "rank": 18,
-   "mv": "new"
+   "rank": 17,
+   "mv": 1
   },
   {
    "id": "9784883843695",
@@ -111,8 +97,8 @@
    "date": "2023-04-20",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3695/9784883843695_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/17468358/",
-   "rank": 11,
-   "mv": 2
+   "rank": 10,
+   "mv": 1
   },
   {
    "id": "9784866802602",
@@ -125,8 +111,8 @@
    "date": "2024-02-19",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2602/9784866802602_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/17739258/",
-   "rank": 19,
-   "mv": "new"
+   "rank": 18,
+   "mv": 1
   },
   {
    "id": "9784023323780",
@@ -140,7 +126,7 @@
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3780/9784023323780_1_5.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18041936/",
    "rank": 1,
-   "mv": 1
+   "mv": 0
   },
   {
    "id": "9784046070821",
@@ -153,8 +139,8 @@
    "date": "2025-01-27",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0821/9784046070821_1_31.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18089654/",
-   "rank": 20,
-   "mv": "new"
+   "rank": 19,
+   "mv": 1
   },
   {
    "id": "9784766835373",
@@ -167,7 +153,21 @@
    "date": "2025-11-26",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5373/9784766835373_1_15.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18410095/",
-   "rank": 12,
+   "rank": 11,
+   "mv": 1
+  },
+  {
+   "id": "9784868450238",
+   "isbn": "9784868450238",
+   "t": "自分と家族の医療と介護のお金で損しない！　税理士・社労士が教える最善の手続きQ＆A大全",
+   "a": "山本宏/山本文枝/佐藤正明/城戸正幸",
+   "p": "文響社",
+   "y": 1815,
+   "c": "eco",
+   "date": "2026-01-08",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0238/9784868450238_1_5.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18445683/",
+   "rank": 20,
    "mv": "new"
   },
   {
@@ -182,7 +182,7 @@
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5489/9784827215489_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18492437/",
    "rank": 5,
-   "mv": "new"
+   "mv": 0
   },
   {
    "id": "9784766874259",
@@ -195,8 +195,8 @@
    "date": "2026-05-15",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4259/9784766874259_1_3.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18543256/",
-   "rank": 13,
-   "mv": -2
+   "rank": 12,
+   "mv": 1
   },
   {
    "id": "9784833440929",
@@ -210,7 +210,7 @@
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0929/9784833440929_1_4.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18641149/",
    "rank": 3,
-   "mv": -2
+   "mv": 0
   },
   {
    "id": "9784478122990",
@@ -224,7 +224,7 @@
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2990/9784478122990_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18661863/",
    "rank": 6,
-   "mv": "new"
+   "mv": 0
   },
   {
    "id": "9784776214809",
@@ -238,7 +238,7 @@
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4809/9784776214809_1_10.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18750505/",
    "rank": 4,
-   "mv": 4
+   "mv": 0
   },
   {
    "id": "9784828428741",
@@ -251,8 +251,8 @@
    "date": "2026-11-20",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8741/9784828428741_1_4.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18720559/",
-   "rank": 9,
-   "mv": "new"
+   "rank": 8,
+   "mv": 1
   },
   {
    "id": "9784798077895",
@@ -650,7 +650,7 @@
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0562/9784591190562.gif?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18875808/",
    "rank": 2,
-   "mv": 1
+   "mv": 0
   },
   {
    "id": "9784591192160",
@@ -664,7 +664,7 @@
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2160/9784591192160.gif?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18875726/",
    "rank": 7,
-   "mv": -2
+   "mv": 0
   },
   {
    "id": "9784788928923",
@@ -687,7 +687,7 @@
    "y": 1870,
    "c": "eco",
    "date": "2026-12-01",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3782/9784300123782_1_56.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3782/9784300123782_1_57.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18804521/"
   },
   {
@@ -831,7 +831,7 @@
    "y": 2420,
    "c": "inv",
    "date": "2026-12-03",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6223/9784910786223_1_45.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6223/9784910786223_1_46.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18872009/"
   },
   {
@@ -955,6 +955,18 @@
    "url": "https://books.rakuten.co.jp/rb/18894755/"
   },
   {
+   "id": "9784784517664",
+   "isbn": "9784784517664",
+   "t": "未来が読める四次元の経済学",
+   "a": "本間裕",
+   "p": "社会評論社",
+   "y": 2200,
+   "c": "eco",
+   "date": "2026-12-08",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7664/9784784517664_1_2.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18903903/"
+  },
+  {
    "id": "9784798199955",
    "isbn": "9784798199955",
    "t": "ソロプレナーの教科書 ひとり起業でEXITを目指す7つのステップ",
@@ -963,7 +975,7 @@
    "y": 2420,
    "c": "biz",
    "date": "2026-12-09",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9955/9784798199955_1_114.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9955/9784798199955_1_115.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18850565/"
   },
   {
@@ -1107,7 +1119,7 @@
    "y": 1980,
    "c": "eco",
    "date": "2026-12-14",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4097/9784480514097_1_4.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4097/9784480514097_1_5.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18866070/"
   },
   {
@@ -1119,7 +1131,7 @@
    "y": 2970,
    "c": "eco",
    "date": "2026-12-14",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6752/9784641166752_1_87.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6752/9784641166752_1_88.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18867921/"
   },
   {
@@ -1143,7 +1155,7 @@
    "y": 1650,
    "c": "eco",
    "date": "2026-12-15",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2773/9784052062773_1_2.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2773/9784052062773_1_3.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18841020/"
   },
   {
@@ -1155,7 +1167,7 @@
    "y": 1650,
    "c": "eco",
    "date": "2026-12-15",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2766/9784052062766_1_2.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2766/9784052062766_1_3.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18841024/"
   },
   {
@@ -1203,7 +1215,7 @@
    "y": 1760,
    "c": "inv",
    "date": "2026-12-16",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3837/9784492733837_1_36.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3837/9784492733837_1_37.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18847889/"
   },
   {
@@ -1503,7 +1515,7 @@
    "y": 2970,
    "c": "eco",
    "date": "2026-12-23",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6776/9784641166776_1_16.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6776/9784641166776_1_17.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18868063/"
   },
   {
@@ -1575,7 +1587,7 @@
    "y": 2420,
    "c": "eco",
    "date": "2026-12-24",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1567/9784641151567_1_84.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1567/9784641151567_1_85.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18816232/"
   },
   {
@@ -1589,18 +1601,6 @@
    "date": "2026-12-24",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4884/9784405104884_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18831872/"
-  },
-  {
-   "id": "9784054071278",
-   "isbn": "9784054071278",
-   "t": "定年後のお金、何から始めればいいですか？",
-   "a": "板倉京",
-   "p": "Gakken",
-   "y": 1870,
-   "c": "eco",
-   "date": "2026-12-24",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1278/9784054071278_1_2.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18841006/"
   },
   {
    "id": "9784593106233",
@@ -1651,6 +1651,30 @@
    "url": "https://books.rakuten.co.jp/rb/18907139/"
   },
   {
+   "id": "9784054071278",
+   "isbn": "9784054071278",
+   "t": "定年後のお金、何から始めればいいですか？",
+   "a": "板倉京",
+   "p": "Gakken",
+   "y": 1870,
+   "c": "eco",
+   "date": "2027-01-05",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1278/9784054071278_1_2.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18841006/"
+  },
+  {
+   "id": "9784911572276",
+   "isbn": "9784911572276",
+   "t": "なぜ大家専門税理士は感謝されて稼げるのか？　申告業務1割、コンサル業務9割で収入を2倍にする方法",
+   "a": "吉田　博之",
+   "p": "つた書房",
+   "y": 1870,
+   "c": "biz",
+   "date": "2027-01-05",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2276/9784911572276.gif?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18867963/"
+  },
+  {
    "id": "9784426131838",
    "isbn": "9784426131838",
    "t": "キミの1万円どう使う？",
@@ -1671,7 +1695,7 @@
    "y": 2200,
    "c": "biz",
    "date": "2027-01-06",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8805/9784492558805_1_8.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8805/9784492558805_1_9.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18902296/"
   },
   {
@@ -1803,7 +1827,7 @@
    "y": 2200,
    "c": "eco",
    "date": "2027-01-20",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1428/9784492371428_1_20.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1428/9784492371428_1_21.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18902133/"
   },
   {
@@ -1983,7 +2007,7 @@
    "y": 1699,
    "c": "inv",
    "date": "2027-01-27",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6495/9784295026495.gif?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6495/9784295026495_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18901402/"
   },
   {
@@ -2061,7 +2085,7 @@
   {
    "id": "9784405120570",
    "isbn": "9784405120570",
-   "t": "サクッとわかるビジネス教養　新 行動経済学",
+   "t": "サクッとわかるビジネス教養　行動経済学 増補改訂版",
    "a": "阿部　誠",
    "p": "新星出版社",
    "y": 1760,
