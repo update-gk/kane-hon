@@ -1,0 +1,23 @@
+{
+  "updated": "2026-12-08",
+  "books": [
+    {
+      "title": "普通に働けない人のための、お金と仕事の設計書",
+      "author": "",
+      "releaseDate": "2026-11-20",
+      "category": "eco",
+      "price": 980,
+      "url": "https://www.amazon.co.jp/s?i=digital-text&k=普通に働けない人のための、お金と仕事の設計書",
+      "note": ""
+    },
+    {
+      "title": "フリーランスになれば、幸せになれると思ってた",
+      "author": "こはく",
+      "releaseDate": "2026-12-04",
+      "category": "biz",
+      "price": 500,
+      "url": "https://www.amazon.co.jp/s?i=digital-text&k=フリーランスになれば、幸せになれると思ってた",
+      "note": "働き方をテーマにしたエッセイです。"
+    }
+  ]
+}

@@ -116,15 +116,16 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 .tabs { display: flex; }
 .tab {
-  flex: 1;
+  flex: 1 1 auto;
+  white-space: nowrap;
   appearance: none;
   background: none;
   border: 0;
   border-bottom: 3px solid transparent;
-  padding: 10px 4px 9px;
+  padding: 10px 2px 9px;
   font-family: var(--mincho);
   font-weight: 800;
-  font-size: 16px;
+  font-size: clamp(13px, 3.9vw, 16px);
   color: var(--muted);
   cursor: pointer;
 }
@@ -273,6 +274,17 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .tag::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: var(--cat); }
 .status { margin-top: 4px; font-size: 12.5px; font-weight: 700; color: var(--accent); }
 .status.done { color: var(--muted); font-weight: 500; }
+.kbadge {
+  display: inline-block;
+  margin-bottom: 4px;
+  padding: 0 8px;
+  border: 1.5px solid var(--accent);
+  border-radius: 4px;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.memo { margin: 4px 0 0; font-size: 12.5px; }
 .acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .btn {
   appearance: none;
@@ -328,6 +340,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
       <button class="tab" role="tab" id="tab-release" data-act="tab" data-tab="release" aria-selected="true" aria-controls="view">発売予定</button>
       <button class="tab" role="tab" id="tab-rank" data-act="tab" data-tab="rank" aria-selected="false" aria-controls="view">売れ筋</button>
       <button class="tab" role="tab" id="tab-cart" data-act="tab" data-tab="cart" aria-selected="false" aria-controls="view">まとめ買い<span class="badge" id="badge" hidden>0</span></button>
+      <button class="tab" role="tab" id="tab-kindle" data-act="tab" data-tab="kindle" aria-selected="false" aria-controls="view">Kindle+で無料</button>
     </div>
     <div class="chips" id="chips" role="group" aria-label="分野で絞り込む">
       <button class="chip" data-act="cat" data-cat="all" aria-pressed="true">すべて</button>
@@ -340,7 +353,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   <main id="view" role="tabpanel" aria-live="polite"><p class="lead">読み込み中です…</p></main>
 
   <p class="foot">
-    書籍情報と表紙画像は楽天ブックスAPIから毎日自動で更新しています。「予定に追加」はGoogleカレンダーの登録画面を開きます（発売日の朝9時から30分の予定）。「Amazonで見る」はISBNからAmazonの商品ページを開きます。<br>
+    書籍情報と表紙画像は楽天ブックスAPIから毎日自動で更新しています。「予定に追加」はGoogleカレンダーの登録画面を開きます（発売日の朝9時から30分の予定）。「Amazonで見る」はISBNからAmazonの商品ページを開きます。「Kindle+で無料」タブは手動で更新する一覧で、「Amazonで見る」は登録したリンク（Amazonの検索結果など）を開きます。<br>
     <a href="https://developers.rakuten.com/" target="_blank" rel="noopener noreferrer">Supported by Rakuten Developers</a>
   </p>
 </div>
@@ -385,6 +398,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
   var STORE_KEY = "kanehon:cart";
   var BOOKS = [];
+  /* kindle.json の状態。null = 読み込み中、false = 読めなかった */
+  var KINDLE = null;
+  var KINDLE_UPDATED = "";
   var state = { tab: "release", cat: "all", cart: loadCart() };
 
   var now = new Date();
@@ -584,11 +600,62 @@ button, a { -webkit-tap-highlight-color: transparent; }
     return h;
   }
 
+  /* "YYYY-MM-DD" → "YYYY年M月D日"。形式が違えば空文字 */
+  function jpDate(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || ""));
+    return m ? m[1] + "年" + (+m[2]) + "月" + (+m[3]) + "日" : "";
+  }
+
+  /* kindle.json は手書きなので、書名のない行は捨て、足りない項目は省いて表示する */
+  function normalizeKindle(list) {
+    return list.filter(function (b) {
+      return b && typeof b.title === "string" && b.title.trim();
+    }).map(function (b) {
+      var title = b.title.trim();
+      return {
+        t: title,
+        a: b.author || "",
+        date: jpDate(b.releaseDate) ? String(b.releaseDate) : "",
+        c: CATS.hasOwnProperty(b.category) ? b.category : "eco",
+        y: Number(b.price) > 0 ? Number(b.price) : 0,
+        url: /^https:\/\//.test(b.url) ? b.url : "https://www.amazon.co.jp/s?i=digital-text&k=" + encodeURIComponent(title),
+        note: b.note || "",
+        img: b.img || ""
+      };
+    }).sort(function (a, b) { return b.date.localeCompare(a.date); });
+  }
+
+  function kindleBookHTML(b) {
+    var cat = CATS[b.c];
+    var img = b.img ? '<img src="' + esc(b.img) + '" alt="" loading="lazy" decoding="async">' : "";
+    return '<article class="book"><div class="cover" style="--cat:' + cat.col + '" aria-hidden="true"><span class="vt">' +
+      esc(b.t.slice(0, 12)) + '</span><span class="obi">' + cat.short + '</span>' + img + '</div>' +
+      '<div><span class="kbadge">Kindle+で無料</span><h3 class="title">' + esc(b.t) + '</h3>' +
+      (b.a ? '<p class="au">' + esc(b.a) + '</p>' : "") +
+      '<div class="meta">' + (b.date ? '<span>発売日 ' + jpDate(b.date) + '</span>' : "") +
+      (b.y ? '<span>通常価格 ' + yen(b.y) + '</span>' : "") +
+      '<span class="tag" style="--cat:' + cat.col + '">' + cat.name + '</span></div>' +
+      (b.note ? '<p class="memo">' + esc(b.note) + '</p>' : "") +
+      '<div class="acts"><a class="btn amz" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer">Amazonで見る' + ICON_EXT + '</a></div></div></article>';
+  }
+
+  function kindleHTML() {
+    var h = '<div class="rankbar"><h2>Kindle+で無料<small>Kindle+（Kindle Unlimited）の有料会員が追加料金なしで読める本</small></h2></div>';
+    if (KINDLE === null) return h + '<p class="lead">読み込み中です…</p>';
+    if (KINDLE === false) return h + '<div class="empty"><p>一覧を読み込めませんでした。時間をおいて開き直してください。</p></div>';
+    var updated = jpDate(KINDLE_UPDATED);
+    h += '<p class="note">対象の本は入れ替わります。借りる前に商品ページで対象表示を確認してください。</p>';
+    if (updated) h += '<p class="lead">この一覧のデータ更新日: ' + updated + '</p>';
+    var list = KINDLE.filter(catOK);
+    if (!list.length) return h + '<div class="empty"><p>この分野の本はまだありません。</p></div>';
+    return h + '<div class="list">' + list.map(kindleBookHTML).join("") + '</div>';
+  }
+
   function render() {
     var v = document.getElementById("view");
-    v.innerHTML = state.tab === "release" ? releaseHTML() : state.tab === "rank" ? rankHTML() : cartHTML();
+    v.innerHTML = state.tab === "release" ? releaseHTML() : state.tab === "rank" ? rankHTML() : state.tab === "kindle" ? kindleHTML() : cartHTML();
 
-    ["release", "rank", "cart"].forEach(function (t) {
+    ["release", "rank", "cart", "kindle"].forEach(function (t) {
       document.getElementById("tab-" + t).setAttribute("aria-selected", String(state.tab === t));
     });
     document.getElementById("chips").hidden = state.tab === "cart";
@@ -669,6 +736,17 @@ button, a { -webkit-tap-highlight-color: transparent; }
       start(j.books, true, j.updated);
     })
     .catch(function () { start(SAMPLE, false, null); });
+
+  /* books.json とは独立に読み込む。失敗しても他のタブには影響しない */
+  fetch("kindle.json", { cache: "no-cache" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (j) {
+      if (!j || !Array.isArray(j.books)) throw new Error("format");
+      KINDLE = normalizeKindle(j.books);
+      KINDLE_UPDATED = j.updated;
+    })
+    .catch(function () { KINDLE = false; })
+    .then(function () { if (state.tab === "kindle") render(); });
 })();
 </script>
 </body>

@@ -8,6 +8,7 @@
 | ファイル | 役割 |
 | --- | --- |
 | `index.html` | 画面（1ファイル）。`books.json` を読み込んで表示。なければサンプル表示 |
+| `kindle.json` | 「Kindle+で無料」タブの一覧（手動で更新。自動更新では上書きされない） |
 | `fetch_books.py` | 楽天ブックスAPIから本を集めて `books.json` を作る |
 | `.github/workflows/update-books.yml` | 毎日 日本時間6時に `fetch_books.py` を実行して保存 |
 
@@ -38,6 +39,48 @@
 ### 5. 最初のデータを取得する
 **Actions** タブ → **update-books** → **Run workflow**。
 1〜2分で `books.json` が作られ、ページが実データ（表紙画像つき）に切り替わります。以降は毎日自動更新されます。
+
+## 「Kindle+で無料」の一覧を更新する（手動）
+
+`kindle.json` は手で管理するファイルです。毎日の自動更新（`fetch_books.py`）は `books.json` だけを書き換えるので、追記した内容は消えません。Amazonのページの自動取得（スクレイピング）はしません。
+
+### 手順
+1. Amazonの商品ページを開いて、Kindle+（Kindle Unlimited）の対象表示があることを目で確認する。
+2. GitHubで `kindle.json` を開き、鉛筆アイコン（Edit）を押す。
+3. `books` の中に1冊分の `{ ... }` を追加する（本と本の間にカンマ `,` を入れる。最後の1冊の後ろには付けない）。
+4. 対象から外れた本は、その `{ ... }` を削除する。
+5. いちばん上の `updated` を確認した日に直して、**Commit changes**。
+
+### 形式
+```json
+{
+  "updated": "2026-12-08",
+  "books": [
+    {
+      "title": "書名",
+      "author": "著者名",
+      "releaseDate": "2026-12-04",
+      "category": "biz",
+      "price": 500,
+      "url": "https://www.amazon.co.jp/s?i=digital-text&k=書名",
+      "note": "ひとことメモ"
+    }
+  ]
+}
+```
+
+| 項目 | 内容 |
+| --- | --- |
+| `title` | 書名（必須。ない本は表示されません） |
+| `author` | 著者名。不明なら `""` |
+| `releaseDate` | 発売日（`YYYY-MM-DD`）。一覧は新しい順に並びます |
+| `category` | `inv`（投資・資産運用） / `biz`（副業・起業） / `eco`（お金の教養）。それ以外は `eco` 扱い |
+| `price` | 通常価格（円、数字だけ） |
+| `url` | `https://` で始まる商品ページか検索結果のURL。空なら書名でKindleストアを検索します |
+| `note` | カードに表示するメモ。不要なら `""` |
+| `img` | 任意。表紙画像のURL。なければ縦書きの簡易表紙になります |
+
+書き間違いでJSONとして読めなくなると、このタブだけ「読み込めませんでした」と表示されます（他のタブは通常どおり動きます）。
 
 ## うまくいかないとき
 
