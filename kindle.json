@@ -2,12 +2,21 @@
   "updated": "2026-12-08",
   "books": [
     {
-      "title": "普通に働けない人のための、お金と仕事の設計書",
+      "title": "日本高配当株 図鑑200 2027年 新春号",
       "author": "",
-      "releaseDate": "2026-11-20",
-      "category": "eco",
-      "price": 980,
-      "url": "https://www.amazon.co.jp/s?i=digital-text&k=普通に働けない人のための、お金と仕事の設計書",
+      "releaseDate": "2026-12-05",
+      "category": "inv",
+      "price": 99,
+      "url": "https://www.amazon.co.jp/s?i=digital-text&k=日本高配当株 図鑑200 2027年 新春号",
+      "note": ""
+    },
+    {
+      "title": "まんがでわかる グローバルマクロ投資戦略: フルカラー版",
+      "author": "",
+      "releaseDate": "2026-12-05",
+      "category": "inv",
+      "price": 600,
+      "url": "https://www.amazon.co.jp/s?i=digital-text&k=まんがでわかる グローバルマクロ投資戦略: フルカラー版",
       "note": ""
     },
     {
@@ -18,6 +27,51 @@
       "price": 500,
       "url": "https://www.amazon.co.jp/s?i=digital-text&k=フリーランスになれば、幸せになれると思ってた",
       "note": "働き方をテーマにしたエッセイです。"
+    },
+    {
+      "title": "築古不動産で詰んだ私が伝えたい失敗しないためにやるべき7つのこと",
+      "author": "",
+      "releaseDate": "2026-12-02",
+      "category": "inv",
+      "price": 99,
+      "url": "https://www.amazon.co.jp/s?i=digital-text&k=築古不動産で詰んだ私が伝えたい失敗しないためにやるべき7つのこと",
+      "note": ""
+    },
+    {
+      "title": "君たちはFIRE後どう生きるか４",
+      "author": "寺澤伸洋",
+      "releaseDate": "2026-11-30",
+      "category": "eco",
+      "price": 980,
+      "url": "https://www.amazon.co.jp/s?i=digital-text&k=君たちはFIRE後どう生きるか４",
+      "note": ""
+    },
+    {
+      "title": "100％ムックシリーズ 株大全2027",
+      "author": "晋遊舎",
+      "releaseDate": "2026-11-27",
+      "category": "inv",
+      "price": 1100,
+      "url": "https://www.amazon.co.jp/s?i=digital-text&k=100％ムックシリーズ 株大全2027",
+      "note": ""
+    },
+    {
+      "title": "普通に働けない人のための、お金と仕事の設計書",
+      "author": "",
+      "releaseDate": "2026-11-20",
+      "category": "eco",
+      "price": 980,
+      "url": "https://www.amazon.co.jp/s?i=digital-text&k=普通に働けない人のための、お金と仕事の設計書",
+      "note": ""
+    },
+    {
+      "title": "100％ムックシリーズ 完全ガイドシリーズ423 投資信託完全ガイド2027",
+      "author": "晋遊舎",
+      "releaseDate": "2026-11-17",
+      "category": "inv",
+      "price": 1100,
+      "url": "https://www.amazon.co.jp/s?i=digital-text&k=100％ムックシリーズ 完全ガイドシリーズ423 投資信託完全ガイド2027",
+      "note": ""
     }
   ]
 }
