@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:53:13+09:00",
+ "updated": "2026-12-13T17:59:50+09:00",
  "genre": "ビジネス・経済・就職",
  "books": [
   {
@@ -13,35 +13,49 @@
    "date": null,
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5395/9784532355395.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/12064406/",
+   "rank": 12,
+   "mv": 6
+  },
+  {
+   "id": "9784775990964",
+   "isbn": "9784775990964",
+   "t": "投資家心理を読み切る板読みデイトレード術",
+   "a": "けむ。",
+   "p": "パンローリング",
+   "y": 3080,
+   "c": "inv",
+   "date": null,
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0964/9784775990964.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/6471005/",
    "rank": 18,
    "mv": "new"
   },
   {
-   "id": "9784774503851",
-   "isbn": "9784774503851",
-   "t": "面白いほど成功するツキの大原則",
-   "a": "西田　文郎",
-   "p": "現代書林",
-   "y": 1540,
-   "c": "eco",
-   "date": "2001-11-16",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3851/9784774503851_1_7.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/1388957/",
-   "rank": 6,
+   "id": "9784775971802",
+   "isbn": "9784775971802",
+   "t": "ミネルヴィニの成長株投資法",
+   "a": "マーク・ミネルヴィニ/山口雅裕",
+   "p": "パンローリング",
+   "y": 3080,
+   "c": "inv",
+   "date": null,
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1802/9784775971802.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/12610575/",
+   "rank": 19,
    "mv": "new"
   },
   {
-   "id": "9784866802602",
-   "isbn": "9784866802602",
-   "t": "改訂版 お金は寝かせて増やしなさい",
-   "a": "水瀬 ケンイチ",
-   "p": "フォレスト出版",
-   "y": 1760,
+   "id": "9784883843695",
+   "isbn": "9784883843695",
+   "t": "マクロ経済学15講",
+   "a": "河原 伸哉/慶田 昌之",
+   "p": "新世社",
+   "y": 2365,
    "c": "eco",
-   "date": "2024-02-19",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2602/9784866802602_1_2.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/17739258/",
-   "rank": 10,
+   "date": "2023-04-20",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3695/9784883843695_1_2.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/17468358/",
+   "rank": 20,
    "mv": "new"
   },
   {
@@ -55,22 +69,8 @@
    "date": "2024-11-20",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3780/9784023323780_1_5.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18041936/",
-   "rank": 1,
-   "mv": 0
-  },
-  {
-   "id": "9784522454374",
-   "isbn": "9784522454374",
-   "t": "マンガでわかる！　超はじめての株式投資",
-   "a": "長期株式投資",
-   "p": "永岡書店",
-   "y": 1078,
-   "c": "inv",
-   "date": "2024-12-20",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4374/9784522454374_1_8.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18062594/",
-   "rank": 11,
-   "mv": "new"
+   "rank": 3,
+   "mv": -2
   },
   {
    "id": "9784478121054",
@@ -83,8 +83,8 @@
    "date": "2025-08-07",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1054/9784478121054_1_6.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18234901/",
-   "rank": 12,
-   "mv": -7
+   "rank": 7,
+   "mv": 5
   },
   {
    "id": "9784046072054",
@@ -97,8 +97,8 @@
    "date": "2025-11-12",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2054/9784046072054_1_20.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18386652/",
-   "rank": 8,
-   "mv": "new"
+   "rank": 5,
+   "mv": 3
   },
   {
    "id": "9784478123140",
@@ -111,8 +111,8 @@
    "date": "2025-11-20",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3140/9784478123140_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18380913/",
-   "rank": 7,
-   "mv": "new"
+   "rank": 4,
+   "mv": 3
   },
   {
    "id": "9784479798446",
@@ -125,8 +125,8 @@
    "date": "2026-02-18",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8446/9784479798446_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18514130/",
-   "rank": 19,
-   "mv": "new"
+   "rank": 13,
+   "mv": 6
   },
   {
    "id": "9784295412250",
@@ -139,36 +139,8 @@
    "date": "2026-07-02",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2250/9784295412250_1_3.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18639920/",
-   "rank": 13,
-   "mv": "new"
-  },
-  {
-   "id": "9784594625030",
-   "isbn": "9784594625030",
-   "t": "楽天証券で始める50歳からの新NISA＆iDeCo",
-   "a": "横山光昭",
-   "p": "扶桑社",
-   "y": 1210,
-   "c": "inv",
-   "date": "2026-07-30",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5030/9784594625030.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18735457/",
-   "rank": 15,
-   "mv": "new"
-  },
-  {
-   "id": "9784776214809",
-   "isbn": "9784776214809",
-   "t": "働きながら1億貯めるAI株式投資の全手順",
-   "a": "上岡　正明",
-   "p": "アスコム",
-   "y": 2420,
-   "c": "inv",
-   "date": "2026-08-31",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4809/9784776214809_1_10.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18750505/",
-   "rank": 20,
-   "mv": -18
+   "rank": 8,
+   "mv": 5
   },
   {
    "id": "9784534062994",
@@ -181,8 +153,8 @@
    "date": "2026-09-18",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2994/9784534062994_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18683257/",
-   "rank": 14,
-   "mv": "new"
+   "rank": 9,
+   "mv": 5
   },
   {
    "id": "9784866809557",
@@ -195,7 +167,49 @@
    "date": "2026-09-18",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9557/9784866809557_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18747107/",
-   "rank": 16,
+   "rank": 10,
+   "mv": 6
+  },
+  {
+   "id": "9784334111113",
+   "isbn": "9784334111113",
+   "t": "独白ーーデフレとの闘い",
+   "a": "黒田東彦",
+   "p": "光文社",
+   "y": 2420,
+   "c": "eco",
+   "date": "2026-10-15",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1113/9784334111113_1_4.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18781905/",
+   "rank": 6,
+   "mv": "new"
+  },
+  {
+   "id": "9784299081070",
+   "isbn": "9784299081070",
+   "t": "ひろゆきのお金の教科書",
+   "a": "ひろゆき(西村博之)",
+   "p": "宝島社",
+   "y": 1650,
+   "c": "eco",
+   "date": "2026-10-15",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1070/9784299081070_1_2.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18780346/",
+   "rank": 14,
+   "mv": "new"
+  },
+  {
+   "id": "9784434387425",
+   "isbn": "9784434387425",
+   "t": "“米ドル利息”でらくらくシニア生活！〜貯蓄を減らさず殖やし続ける資産運用術〜",
+   "a": "能登清文",
+   "p": "夢パブリッシング",
+   "y": 1870,
+   "c": "inv",
+   "date": "2026-10-20",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7425/9784434387425_1_4.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18794787/",
+   "rank": 15,
    "mv": "new"
   },
   {
@@ -209,21 +223,35 @@
    "date": "2026-11-19",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2693/9784478122693_1_3.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18816539/",
-   "rank": 2,
+   "rank": 1,
+   "mv": 1
+  },
+  {
+   "id": "9784296128099",
+   "isbn": "9784296128099",
+   "t": "株式投資2027",
+   "a": "前田昌孝",
+   "p": "日経BP 日本経済新聞出版",
+   "y": 1320,
+   "c": "inv",
+   "date": "2026-11-20",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8099/9784296128099_1_6.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18825660/",
+   "rank": 17,
    "mv": "new"
   },
   {
-   "id": "9784478124734",
-   "isbn": "9784478124734",
-   "t": "すごい分散投資",
-   "a": "中島　武信",
-   "p": "ダイヤモンド社",
-   "y": 1870,
-   "c": "inv",
-   "date": "2026-11-26",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4734/9784478124734_1_2.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18816545/",
-   "rank": 4,
+   "id": "9784300123645",
+   "isbn": "9784300123645",
+   "t": "中小企業診断士　2027年度版　最速合格のためのスピードテキスト　4経済学・経済政策",
+   "a": "TAC中小企業診断士講座",
+   "p": "TAC出版",
+   "y": 2970,
+   "c": "eco",
+   "date": "2026-11-24",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3645/9784300123645_1_54.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18804322/",
+   "rank": 16,
    "mv": "new"
   },
   {
@@ -237,32 +265,8 @@
    "date": "2026-11-26",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7526/9784813087526_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18767523/",
-   "rank": 17,
-   "mv": "new"
-  },
-  {
-   "id": "9784911636206",
-   "isbn": "9784911636206",
-   "t": "資本主義の本当の意味を知っていますか？",
-   "a": "大村大次郎",
-   "p": "かや書房",
-   "y": 1650,
-   "c": "eco",
-   "date": "2026-11-28",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6206/9784911636206_1_5.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18831131/"
-  },
-  {
-   "id": "9784074639588",
-   "isbn": "9784074639588",
-   "t": "iDeCoをはじめようと思ったら知りたいことが全部のってる本",
-   "a": "深田晶恵",
-   "p": "主婦の友社",
-   "y": 1760,
-   "c": "inv",
-   "date": "2026-11-28",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9588/9784074639588_1_2.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18881433/"
+   "rank": 11,
+   "mv": 6
   },
   {
    "id": "9784415337722",
@@ -299,20 +303,6 @@
    "date": "2026-11-30",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7278/9784322147278_1_3.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18882300/"
-  },
-  {
-   "id": "9784591192160",
-   "isbn": "9784591192160",
-   "t": "お金は攻略できる2　ファイナンス　お金が動くしくみ編",
-   "a": "橘　玲",
-   "p": "ポプラ社",
-   "y": 1760,
-   "c": "eco",
-   "date": "2026-12-01",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2160/9784591192160.gif?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18875726/",
-   "rank": 5,
-   "mv": "new"
   },
   {
    "id": "9784788928923",
@@ -361,6 +351,18 @@
    "date": "2026-12-01",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0562/9784591190562.gif?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18875808/"
+  },
+  {
+   "id": "9784591192160",
+   "isbn": "9784591192160",
+   "t": "お金は攻略できる2　ファイナンス　お金が動くしくみ編",
+   "a": "橘　玲",
+   "p": "ポプラ社",
+   "y": 1760,
+   "c": "eco",
+   "date": "2026-12-01",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2160/9784591192160.gif?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18875726/"
   },
   {
    "id": "9784322147056",
@@ -613,8 +615,8 @@
    "date": "2026-12-07",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5141/9784023335141_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18847460/",
-   "rank": 3,
-   "mv": "new"
+   "rank": 2,
+   "mv": 1
   },
   {
    "id": "9784883844463",
@@ -661,7 +663,7 @@
    "y": 2420,
    "c": "biz",
    "date": "2026-12-09",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9955/9784798199955_1_131.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9955/9784798199955_1_132.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18850565/"
   },
   {
@@ -817,7 +819,7 @@
    "y": 1100,
    "c": "inv",
    "date": "2026-12-14",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8032/9784801828032_1_2.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8032/9784801828032_1_3.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18805813/"
   },
   {
@@ -1225,7 +1227,7 @@
    "y": 2970,
    "c": "eco",
    "date": "2026-12-22",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6776/9784641166776_1_33.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6776/9784641166776_1_34.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18868063/"
   },
   {
@@ -1277,20 +1279,6 @@
    "url": "https://books.rakuten.co.jp/rb/18912492/"
   },
   {
-   "id": "9784142289264",
-   "isbn": "9784142289264",
-   "t": "NHK3か月でマスターする　経済　1月号",
-   "a": "宮本 弘曉/柴田 英嗣",
-   "p": "NHK出版",
-   "y": 1430,
-   "c": "eco",
-   "date": "2026-12-23",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9264/9784142289264.gif?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18903524/",
-   "rank": 9,
-   "mv": "new"
-  },
-  {
    "id": "9784526084652",
    "isbn": "9784526084652",
    "t": "日本金融の盲点",
@@ -1339,6 +1327,18 @@
    "url": "https://books.rakuten.co.jp/rb/18902487/"
   },
   {
+   "id": "9784142289264",
+   "isbn": "9784142289264",
+   "t": "NHK3か月でマスターする　経済　1月号",
+   "a": "宮本 弘曉/柴田 英嗣",
+   "p": "NHK出版",
+   "y": 1430,
+   "c": "eco",
+   "date": "2026-12-23",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9264/9784142289264.gif?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18903524/"
+  },
+  {
    "id": "9784074638468",
    "isbn": "9784074638468",
    "t": "こどもNISAをはじめようと思ったら知りたいことが全部のってる本",
@@ -1359,7 +1359,7 @@
    "y": 2420,
    "c": "eco",
    "date": "2026-12-24",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1567/9784641151567_1_101.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1567/9784641151567_1_102.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18816232/"
   },
   {
@@ -1395,7 +1395,7 @@
    "y": 5280,
    "c": "eco",
    "date": "2026-12-25",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6745/9784641166745_1_47.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6745/9784641166745_1_48.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18868062/"
   },
   {
@@ -1671,7 +1671,7 @@
    "y": 1980,
    "c": "eco",
    "date": "2027-01-22",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1760/9784828311760_1_3.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1760/9784828311760_1_4.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18932316/"
   },
   {
