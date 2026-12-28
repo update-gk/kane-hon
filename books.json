@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-27T09:19:54+09:00",
+ "updated": "2026-12-28T09:32:30+09:00",
  "genre": "ビジネス・経済・就職",
  "books": [
   {
-   "id": "9784775972564",
-   "isbn": "9784775972564",
-   "t": "リスクの心理学新版",
-   "a": "アリ・キエフ/平野誠一",
+   "id": "9784775992036",
+   "isbn": "9784775992036",
+   "t": "大相場の先頭を走る先導株の探し方　物理学から生まれた「クリアトレード理論」",
+   "a": "Mr．K",
    "p": "パンローリング",
-   "y": 1980,
+   "y": 3080,
    "c": "inv",
    "date": null,
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2564/9784775972564.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/16054745/",
-   "rank": 10,
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2036/9784775992036_1_2.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18893260/",
+   "rank": 7,
    "mv": "new"
   },
   {
@@ -27,8 +27,36 @@
    "date": "2021-01-14",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2014/9784478112014_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/16515141/",
-   "rank": 9,
-   "mv": 1
+   "rank": 18,
+   "mv": -9
+  },
+  {
+   "id": "9784478112694",
+   "isbn": "9784478112694",
+   "t": "13歳からの億万長者入門",
+   "a": "ジェームス・マッケナ/ジェニーン・グリスタ/マット・フォンテイン/関　美和",
+   "p": "ダイヤモンド社",
+   "y": 1650,
+   "c": "eco",
+   "date": "2021-09-30",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2694/9784478112694_1_2.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/16820439/",
+   "rank": 8,
+   "mv": "new"
+  },
+  {
+   "id": "9784478114131",
+   "isbn": "9784478114131",
+   "t": "サイコロジー・オブ・マネー",
+   "a": "モーガン・ハウセル/児島　修",
+   "p": "ダイヤモンド社",
+   "y": 1870,
+   "c": "eco",
+   "date": "2021-12-09",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4131/9784478114131_1_2.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/16915229/",
+   "rank": 11,
+   "mv": "new"
   },
   {
    "id": "9784801400993",
@@ -41,8 +69,22 @@
    "date": "2022-08-16",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0993/9784801400993_1_13.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/17181684/",
-   "rank": 2,
-   "mv": 1
+   "rank": 3,
+   "mv": -1
+  },
+  {
+   "id": "9784805727126",
+   "isbn": "9784805727126",
+   "t": "やっぱり経済学はおもしろい！",
+   "a": "中央大学経済学部",
+   "p": "中央大学出版部",
+   "y": 990,
+   "c": "eco",
+   "date": "2023-07-25",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7126/9784805727126_1_33.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/17570113/",
+   "rank": 19,
+   "mv": "new"
   },
   {
    "id": "9784023323780",
@@ -55,49 +97,49 @@
    "date": "2024-11-20",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3780/9784023323780_1_5.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18041936/",
-   "rank": 3,
-   "mv": -1
+   "rank": 2,
+   "mv": 1
   },
   {
-   "id": "9784046079749",
-   "isbn": "9784046079749",
-   "t": "年収300万円から年配当804万円をもらう「激・増配株」投資入門",
-   "a": "Ricky",
-   "p": "KADOKAWA",
-   "y": 2090,
-   "c": "inv",
-   "date": "2026-04-03",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9749/9784046079749_1_24.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18531410/",
-   "rank": 16,
+   "id": "9784478121054",
+   "isbn": "9784478121054",
+   "t": "漫画 お金の大冒険",
+   "a": "両＠リベ大学長",
+   "p": "ダイヤモンド社",
+   "y": 1958,
+   "c": "eco",
+   "date": "2025-08-07",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1054/9784478121054_1_6.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18234901/",
+   "rank": 12,
    "mv": "new"
   },
   {
-   "id": "9784828428185",
-   "isbn": "9784828428185",
-   "t": "日本経済 成長の道筋が見えた　〜誤解ばかりの財政と国債の真実〜",
-   "a": "会田卓司",
-   "p": "ビジネス社",
-   "y": 1980,
+   "id": "9784766835373",
+   "isbn": "9784766835373",
+   "t": "金融機関行職員の　サイバーセキュリティの基本（銀行業務検定試験　金融サイバーセキュリティ3級　公式テキスト＆問題集）",
+   "a": "株式会社エス・ピー・ネットワーク総合研究部",
+   "p": "経済法令研究会",
+   "y": 2530,
    "c": "eco",
-   "date": "2026-04-03",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8185/9784828428185_1_4.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18533217/",
-   "rank": 17,
-   "mv": -3
+   "date": "2025-11-26",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5373/9784766835373_1_15.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18410095/",
+   "rank": 20,
+   "mv": "new"
   },
   {
-   "id": "9784480077400",
-   "isbn": "9784480077400",
-   "t": "日本経済を診る",
-   "a": "齊藤 誠",
-   "p": "筑摩書房",
-   "y": 1320,
+   "id": "9784766431018",
+   "isbn": "9784766431018",
+   "t": "医療崩壊の経済学",
+   "a": "高久玲音",
+   "p": "慶應義塾大学出版会",
+   "y": 3300,
    "c": "eco",
-   "date": "2026-04-09",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7400/9784480077400_1_3.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18548527/",
-   "rank": 6,
+   "date": "2026-04-15",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1018/9784766431018_1_8.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18554778/",
+   "rank": 13,
    "mv": "new"
   },
   {
@@ -111,21 +153,7 @@
    "date": "2026-04-28",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1491/9784046071491_1_16.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18554811/",
-   "rank": 7,
-   "mv": 2
-  },
-  {
-   "id": "9784833440929",
-   "isbn": "9784833440929",
-   "t": "プアジャパン",
-   "a": "橘玲",
-   "p": "プレジデント社",
-   "y": 1870,
-   "c": "eco",
-   "date": "2026-06-16",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0929/9784833440929_1_4.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18641149/",
-   "rank": 11,
+   "rank": 6,
    "mv": 1
   },
   {
@@ -139,8 +167,8 @@
    "date": "2026-08-31",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4809/9784776214809_1_10.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18750505/",
-   "rank": 8,
-   "mv": -1
+   "rank": 4,
+   "mv": 4
   },
   {
    "id": "9784043302260",
@@ -153,7 +181,21 @@
    "date": "2026-09-11",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2260/9784043302260_1_27.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18716880/",
-   "rank": 5,
+   "rank": 14,
+   "mv": -9
+  },
+  {
+   "id": "9784866678436",
+   "isbn": "9784866678436",
+   "t": "誰も教えてくれなかった 本当のお金の守り方",
+   "a": "中城裕貴",
+   "p": "あさ出版",
+   "y": 1815,
+   "c": "eco",
+   "date": "2026-10-14",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8436/9784866678436_1_5.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18765137/",
+   "rank": 15,
    "mv": "new"
   },
   {
@@ -167,8 +209,8 @@
    "date": "2026-10-27",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1761/9784800721761_1_6.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18813870/",
-   "rank": 13,
-   "mv": 4
+   "rank": 16,
+   "mv": -3
   },
   {
    "id": "9784478126073",
@@ -181,49 +223,21 @@
    "date": "2026-11-19",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6073/9784478126073_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18816553/",
-   "rank": 14,
-   "mv": "new"
+   "rank": 17,
+   "mv": -3
   },
   {
-   "id": "9784054071360",
-   "isbn": "9784054071360",
-   "t": "13歳からのオルカン",
-   "a": "代田秀雄",
-   "p": "Gakken",
-   "y": 1650,
+   "id": "9784478124734",
+   "isbn": "9784478124734",
+   "t": "すごい分散投資",
+   "a": "中島　武信",
+   "p": "ダイヤモンド社",
+   "y": 1870,
    "c": "inv",
-   "date": "2026-11-19",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1360/9784054071360_1_3.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18793520/",
-   "rank": 18,
-   "mv": "new"
-  },
-  {
-   "id": "9784799114650",
-   "isbn": "9784799114650",
-   "t": "社長！ 会社の数字はココだけ見とけば、お金の攻守がひと目でわかります！",
-   "a": "飯島彰仁",
-   "p": "すばる舎",
-   "y": 1980,
-   "c": "eco",
    "date": "2026-11-26",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4650/9784799114650_1_5.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18784840/",
-   "rank": 12,
-   "mv": "new"
-  },
-  {
-   "id": "9784434390203",
-   "isbn": "9784434390203",
-   "t": "あなたの資産を奪ってしまう26の“お金のワナ”〜投資や資産運用をはじめる前に読む本〜",
-   "a": "五十嵐悠太",
-   "p": "夢パブリッシング",
-   "y": 1980,
-   "c": "inv",
-   "date": "2026-12-14",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0203/9784434390203_1_5.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18864374/",
-   "rank": 20,
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4734/9784478124734_1_2.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18816545/",
+   "rank": 9,
    "mv": "new"
   },
   {
@@ -249,6 +263,18 @@
    "date": "2026-12-14",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4506/9784799114506_1_2.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18827164/"
+  },
+  {
+   "id": "9784434390203",
+   "isbn": "9784434390203",
+   "t": "あなたの資産を奪ってしまう26の“お金のワナ”〜投資や資産運用をはじめる前に読む本〜",
+   "a": "五十嵐悠太",
+   "p": "夢パブリッシング",
+   "y": 1980,
+   "c": "inv",
+   "date": "2026-12-14",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0203/9784434390203_1_5.jpg?_ex=200x200",
+   "url": "https://books.rakuten.co.jp/rb/18864374/"
   },
   {
    "id": "9784480514097",
@@ -345,8 +371,8 @@
    "date": "2026-12-16",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1157/9784043301157_1_12.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18864965/",
-   "rank": 15,
-   "mv": -10
+   "rank": 5,
+   "mv": 10
   },
   {
    "id": "9784866678429",
@@ -445,8 +471,8 @@
    "date": "2026-12-17",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5537/9784166615537_1_6.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18894795/",
-   "rank": 4,
-   "mv": 0
+   "rank": 10,
+   "mv": -6
   },
   {
    "id": "9784300124277",
@@ -458,9 +484,7 @@
    "c": "inv",
    "date": "2026-12-17",
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4277/9784300124277_1_61.jpg?_ex=200x200",
-   "url": "https://books.rakuten.co.jp/rb/18847367/",
-   "rank": 19,
-   "mv": "new"
+   "url": "https://books.rakuten.co.jp/rb/18847367/"
   },
   {
    "id": "9784300124284",
@@ -987,7 +1011,7 @@
    "y": 2200,
    "c": "biz",
    "date": "2027-01-10",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4013/9784911304013_1_10.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4013/9784911304013_1_12.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18951900/"
   },
   {
@@ -1083,7 +1107,7 @@
    "y": 1870,
    "c": "inv",
    "date": "2027-01-15",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6190/9784093116190_1_19.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6190/9784093116190_1_21.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18915773/"
   },
   {
@@ -1191,7 +1215,7 @@
    "y": 1980,
    "c": "eco",
    "date": "2027-01-22",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1760/9784828311760_1_31.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1760/9784828311760_1_33.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18932316/"
   },
   {
@@ -1443,7 +1467,7 @@
    "y": 2750,
    "c": "eco",
    "date": "2027-01-30",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6514/9784762036514_1_6.jpg?_ex=200x200",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6514/9784762036514_1_8.jpg?_ex=200x200",
    "url": "https://books.rakuten.co.jp/rb/18958014/"
   },
   {
